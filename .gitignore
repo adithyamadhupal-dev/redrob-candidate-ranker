@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.streamlit/
+artifacts/*.tmp
+artifacts/*.log
+sample_output/*.tmp
+.DS_Store
+__MACOSX/
+data/candidates.jsonl
+artifacts/candidate_features.jsonl

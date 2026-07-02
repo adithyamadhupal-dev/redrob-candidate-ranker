@@ -1,0 +1,50 @@
+# Redrob Hackathon submission metadata.
+# Fill the identity and hosting fields before portal upload.
+
+team_name: "your-team-name-here"
+
+primary_contact:
+  name: "Full Name"
+  email: "primary@example.com"
+  phone: "+91-XXXXXXXXXX"
+
+team_members:
+  - name: "Member 1 Full Name"
+    email: "member1@example.com"
+    role: "ML Engineer"
+
+github_repo: "https://github.com/YOUR_USERNAME/YOUR_REPO"
+sandbox_link: "https://huggingface.co/spaces/YOUR_USERNAME/redrob-ranker"
+reproduce_command: "python rank.py --candidates ./data/candidates.jsonl --jd ./data/job_description.docx --out ./submission.csv --artifacts ./artifacts --top-k 100"
+
+compute:
+  platform: "Local CPU machine"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11"
+  os: "Windows"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: true
+  pre_computation_time_minutes: 5
+
+ai_tools_used:
+  - "ChatGPT"
+
+ai_usage_summary: |
+  AI assistance was used for implementation support and review. No candidate
+  data is sent to any hosted LLM or external API during ranking.
+
+methodology_summary: |
+  Hybrid offline ranker combining semantic similarity, trusted skill evidence,
+  career relevance, experience fit, product-company exposure, location,
+  behavioral availability, and explicit honeypot/disqualifier penalties. The
+  system is deterministic, CPU-only, and generates grounded reasoning from
+  candidate profile facts.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true

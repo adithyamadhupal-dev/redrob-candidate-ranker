@@ -1,0 +1,12 @@
+{
+  "candidate_count": 100000,
+  "candidates_path": "data\\candidates.jsonl",
+  "candidates_sha256": "de7b8cae39a9f9378a2cd4f8153bfc1f84960bce0ae520f263423d129df4b335",
+  "jd_path": "data\\job_description.docx",
+  "jd_sha256": "1e91dd0f5c6e4e1ecf0f5e26aecb9c3a759993ebf463162ec28c9f89b5f228ff",
+  "semantic_backend": "hashing",
+  "model_path": "C:\\Users\\adith\\OneDrive\\Documents\\Codex\\project\\models\\all-MiniLM-L6-v2",
+  "feature_path": "artifacts\\candidate_features.jsonl",
+  "embeddings_saved": true,
+  "elapsed_seconds": 294.88
+}
